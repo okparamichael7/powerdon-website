@@ -2,6 +2,8 @@
 
 import { z } from "zod";
 import { sendAffiliateSignupEmail } from "@/lib/mail";
+import { insertAffiliateSignup } from "@/lib/db/queries";
+import { isDatabaseConfigured } from "@/lib/db/supabase";
 
 const affiliateSignupSchema = z.object({
   firstName: z.string().min(1, "First name is required"),
@@ -34,6 +36,19 @@ export async function affiliateSignup(
 
     const { password: _password, agreement: _agreement, ...rest } =
       validation.data;
+
+    if (isDatabaseConfigured()) {
+      const dbResult = await insertAffiliateSignup({
+        name: `${rest.firstName} ${rest.lastName}`.trim(),
+        email: rest.email,
+        phone: rest.phone,
+        message: rest.notifications ? "Opted in to notifications" : null,
+      });
+      if (!dbResult.ok) {
+        console.error("[affiliate signup] DB insert failed:", dbResult.error);
+      }
+    }
+
     const { requestId } = await sendAffiliateSignupEmail(rest);
     return { success: true, requestId };
   } catch (error) {
