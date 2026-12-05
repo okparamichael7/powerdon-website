@@ -1,8 +1,10 @@
 import { track } from "@vercel/analytics";
+import { sendGAEvent } from "@/lib/consent";
 
 /**
  * Analytics Utilities
- * Using Vercel Analytics for web analytics
+ * Using Vercel Analytics for web analytics. Custom events are also sent to
+ * Google Analytics 4 when the visitor has accepted analytics cookies.
  *
  * Vercel Analytics automatically tracks:
  * - Page views
@@ -33,6 +35,11 @@ export function trackEvent(
 
   try {
     track(name, properties);
+    // GA4 counts page views itself, and conversions go to GA4 as
+    // "generate_lead" (see trackConversion), so skip those two here.
+    if (name !== "page_view" && name !== "conversion") {
+      sendGAEvent(name, properties);
+    }
   } catch (error) {
     // Silently fail in production, but log in development
     if (process.env.NODE_ENV === "development") {
@@ -70,6 +77,18 @@ export function trackConversion(conversionType: string, value?: number) {
     type: conversionType,
     ...(value !== undefined && { value }),
   });
+
+  // GA4 recommended lead event. Mark "generate_lead" as a key event in
+  // GA4 (Admin → Events) to count form submissions as conversions.
+  if (typeof window === "undefined") return;
+  try {
+    sendGAEvent("generate_lead", {
+      form_type: conversionType,
+      page_path: window.location.pathname,
+    });
+  } catch {
+    // Never block the form flow on analytics.
+  }
 }
 
 /**

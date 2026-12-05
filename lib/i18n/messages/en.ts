@@ -60,7 +60,16 @@ export const enMessages = {
       legal: {
         terms: "Terms of Use",
         privacy: "Privacy Policy",
+        cookieSettings: "Cookie settings",
       },
+    },
+    cookieBanner: {
+      title: "Cookies on powerdon.nl",
+      description:
+        "We'd like to use analytics cookies (Google Analytics) to see how visitors use our site so we can improve it. We only place them if you accept. You can change your choice at any time via \"Cookie settings\" at the bottom of the page.",
+      privacyLink: "Privacy Policy",
+      accept: "Accept",
+      reject: "Reject",
     },
     backLinks: {
       advertising: "Back to Advertising",
