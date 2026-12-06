@@ -86,6 +86,12 @@ export function StickyHeader({ isMenuOpen, setIsMenuOpen }: StickyHeaderProps) {
                 {copy.header.navigation.reserve}
               </Link>
               <Link
+                href={href("/powerbankstation-festival")}
+                className="block text-white text-sm font-medium"
+              >
+                {copy.header.navigation.festivals}
+              </Link>
+              <Link
                 href={href("/advertising")}
                 className="block text-white text-sm font-medium"
               >

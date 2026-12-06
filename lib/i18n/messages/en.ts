@@ -17,6 +17,7 @@ export const enMessages = {
         "Powerdon is currently in testing phase. Join our pre-launch program for exclusive early access and pilot opportunities.",
       navigation: {
         reserve: "Reserve station",
+        festivals: "For festivals",
         advertising: "Advertising",
         company: "The company",
         contact: "Contact",
