@@ -6,7 +6,7 @@ Dutch terms for the same service: powerbankstation huren, powerbank verhuur voor
 
 ## Services
 
-- [Power bank stations for festivals and events](https://www.powerdon.nl/powerbankstation-festival): Powerdon delivers, installs and manages self-service power bank rental stations at the event. No cost or investment for the organizer, who receives a share of the rental revenue. Visitors rent a charged power bank at the station for €1 per 10 minutes and return it to a station when done. A station holds 48 or 64 power banks and is installed in under 20 minutes, with no changes to the site layout.
+- [Power bank stations for festivals and events](https://www.powerdon.nl/reserve): Powerdon delivers, installs and manages self-service power bank rental stations at the event. No cost or investment for the organizer, who receives a share of the rental revenue. Visitors rent a charged power bank at the station for €1 per 10 minutes and return it to a station when done. A station holds 48 or 64 power banks and is installed in under 20 minutes, with no changes to the site layout.
 - [Advertising on LED screens at events](https://www.powerdon.nl/advertising): Every station has a built-in LED screen. Brands and sponsors run ads, branded stations or partnership campaigns that reach festival visitors while they wait and charge. Organizers can also use the screens for their own messages.
 
 ## Who it is for
@@ -22,8 +22,7 @@ Hoorn zingt Hollands, Fawaka Fest (The Hague), Myrch Fest, House Garden, Outdoor
 ## Key pages
 
 - [Home](https://www.powerdon.nl/)
-- [Power bank stations for festivals: how it works, cost, FAQ](https://www.powerdon.nl/powerbankstation-festival) ([Dutch](https://www.powerdon.nl/nl/powerbankstation-festival))
-- [Get a power bank station for your event](https://www.powerdon.nl/reserve)
+- [Power bank stations for festivals: how it works, cost, FAQ](https://www.powerdon.nl/reserve) ([Dutch](https://www.powerdon.nl/nl/reserve))
 - [Request a station (form)](https://www.powerdon.nl/reserve/form)
 - [Advertising on Powerdon screens](https://www.powerdon.nl/advertising)
 - [Request an advertising quote](https://www.powerdon.nl/advertising/quote)

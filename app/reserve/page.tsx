@@ -6,6 +6,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { StickyHeader } from "@/components/sticky-header";
 import { PageStickyHeader } from "@/components/page-sticky-header";
 import { Footer } from "@/components/footer";
+import { FestivalSection } from "@/components/festival-section";
 import { useTranslation } from "@/lib/i18n/useTranslation";
 import { trackButtonClick } from "@/lib/analytics";
 
@@ -161,6 +162,9 @@ export default function ReserveStation() {
             </div>
           </div>
         </div>
+
+        {/* Festival information */}
+        <FestivalSection />
       </div>
 
       <Footer />

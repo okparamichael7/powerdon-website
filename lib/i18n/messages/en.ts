@@ -1096,17 +1096,6 @@ export const enMessages = {
           "book festival charging",
         ],
       },
-      festivalStations: {
-        title: "Free Power Bank Stations for Festivals",
-        description:
-          "Free power bank rental stations for your festival or event. We deliver, install and run them; visitors pay €1 per 10 minutes and you share in the revenue.",
-        keywords: [
-          "power bank station festival",
-          "power bank rental for festivals",
-          "phone charging at festivals",
-          "free charging station for events",
-        ],
-      },
       guides: {
         title: "Knowledge Base for Festival and Event Organizers",
         description:
