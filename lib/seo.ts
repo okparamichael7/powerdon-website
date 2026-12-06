@@ -12,19 +12,25 @@ import {
  * Centralized SEO management for PowerDon website
  */
 
-// Base URL - Update this to your production domain
+// Base URL. www.powerdon.nl is the primary domain on Vercel (powerdon.nl
+// redirects to it), so canonical URLs, hreflang and the sitemap must use www.
+const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL || "https://www.powerdon.nl"
+).replace(/\/$/, "");
+
 export const siteConfig = {
   name: "PowerDon",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://powerdon.nl",
-  ogImage: "/images/powerdon-logo-black.png",
+  url: SITE_URL,
+  // 1200x630 social preview image
+  ogImage: "/images/og-powerdon.png",
   links: {
-    twitter: "https://twitter.com/powerdon",
     linkedin: "https://www.linkedin.com/company/powerdon/",
-    instagram: "https://instagram.com/powerdon",
+    instagram: "https://www.instagram.com/powerdon.nl/",
   },
   contact: {
     email: "support@powerdon.nl",
-    phone: "+31 (06)13071536",
+    // E.164 format, as search engines expect in structured data
+    phone: "+31613071536",
     address: {
       street: "Luzacstraat 7A01",
       city: "Rotterdam",
@@ -35,16 +41,27 @@ export const siteConfig = {
   organization: {
     name: "PowerDon B.V.",
     legalName: "PowerDon B.V.",
-    url: "https://powerdon.nl",
-    logo: "https://powerdon.nl/images/powerdon-logo-black.png",
+    url: SITE_URL,
+    logo: `${SITE_URL}/images/powerdon-logo-black.png`,
     foundingDate: "2024",
+    // Only profiles that actually belong to PowerDon
     sameAs: [
-      "https://twitter.com/powerdon",
       "https://www.linkedin.com/company/powerdon/",
-      "https://instagram.com/powerdon",
+      "https://www.instagram.com/powerdon.nl/",
     ],
   },
+  // Countries where PowerDon operates (ISO 3166-1)
+  areaServed: ["NL", "BE"],
+  knowsAbout: [
+    "Power bank rental stations",
+    "Phone charging at festivals and events",
+    "Event advertising on LED screens",
+    "Digital signage at events",
+    "Revenue share for event organizers",
+  ],
 };
+
+const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 
 /**
  * Generate metadata for pages
@@ -121,17 +138,23 @@ export function generateMetadata({
       title: pageTitle,
       description: pageDescription,
       images: [pageImage],
-      creator: "@powerdon",
     },
     alternates: {
       canonical: pageUrl,
-      languages: Object.fromEntries(
-        locales.map((value) => {
-          const localized = localizePath(path || "/", value);
-          const url = `${siteConfig.url}${localized === "/" ? "" : localized}`;
-          return [value, url];
-        }),
-      ),
+      languages: {
+        ...Object.fromEntries(
+          locales.map((value) => {
+            const localized = localizePath(path || "/", value);
+            const url = `${siteConfig.url}${localized === "/" ? "" : localized}`;
+            return [value, url];
+          }),
+        ),
+        "x-default": `${siteConfig.url}${
+          localizePath(path || "/", defaultLocale) === "/"
+            ? ""
+            : localizePath(path || "/", defaultLocale)
+        }`,
+      },
     },
     metadataBase: new URL(siteConfig.url),
     verification: {
@@ -146,12 +169,17 @@ export function generateMetadata({
 /**
  * Generate structured data (JSON-LD) for Organization
  */
-export function getOrganizationSchema() {
+export function getOrganizationSchema(description?: string) {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: siteConfig.organization.name,
+    "@id": ORGANIZATION_ID,
+    name: siteConfig.name,
+    alternateName: "Powerdon",
     legalName: siteConfig.organization.legalName,
+    ...(description ? { description } : {}),
+    knowsAbout: siteConfig.knowsAbout,
+    areaServed: siteConfig.areaServed,
     url: siteConfig.organization.url,
     logo: siteConfig.organization.logo,
     foundingDate: siteConfig.organization.foundingDate,
@@ -160,7 +188,7 @@ export function getOrganizationSchema() {
       telephone: siteConfig.contact.phone,
       contactType: "customer service",
       email: siteConfig.contact.email,
-      areaServed: "NL",
+      areaServed: siteConfig.areaServed,
       availableLanguage: ["en", "nl"],
     },
     address: {
@@ -177,13 +205,17 @@ export function getOrganizationSchema() {
 /**
  * Generate structured data for LocalBusiness
  */
-export function getLocalBusinessSchema() {
+export function getLocalBusinessSchema(description?: string) {
   return {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    name: siteConfig.organization.name,
-    image: siteConfig.organization.logo,
-    "@id": `${siteConfig.url}#organization`,
+    "@id": `${SITE_URL}/#localbusiness`,
+    name: siteConfig.name,
+    ...(description ? { description } : {}),
+    image: `${SITE_URL}${siteConfig.ogImage}`,
+    logo: siteConfig.organization.logo,
+    parentOrganization: { "@id": ORGANIZATION_ID },
+    sameAs: siteConfig.organization.sameAs,
     url: siteConfig.url,
     telephone: siteConfig.contact.phone,
     email: siteConfig.contact.email,
@@ -214,34 +246,37 @@ export function getLocalBusinessSchema() {
       },
     ],
     priceRange: "€€",
-    areaServed: {
-      "@type": "Country",
-      name: "Netherlands",
-    },
+    areaServed: [
+      { "@type": "Country", name: "Netherlands" },
+      { "@type": "Country", name: "Belgium" },
+    ],
   };
 }
 
 /**
  * Generate structured data for Product/Service
  */
-export function getServiceSchema() {
+export function getServiceSchema(service?: {
+  name: string;
+  serviceType: string;
+  description: string;
+  url?: string;
+}) {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
-    serviceType: "Portable Charging Station Rental",
-    provider: {
-      "@type": "Organization",
-      name: siteConfig.organization.name,
-    },
-    areaServed: {
-      "@type": "Country",
-      name: "Netherlands",
-    },
-    description: "",
-    offers: {
-      "@type": "Offer",
-      priceCurrency: "EUR",
-      availability: "https://schema.org/InStock",
+    name: service?.name ?? "Power bank rental stations for events",
+    serviceType: service?.serviceType ?? "Power bank rental station",
+    description: service?.description ?? "",
+    ...(service?.url ? { url: service.url } : {}),
+    provider: { "@id": ORGANIZATION_ID },
+    areaServed: [
+      { "@type": "Country", name: "Netherlands" },
+      { "@type": "Country", name: "Belgium" },
+    ],
+    audience: {
+      "@type": "BusinessAudience",
+      audienceType: "Festival and event organizers, brands and advertisers",
     },
   };
 }
@@ -253,16 +288,10 @@ export function getWebSiteSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": `${SITE_URL}/#website`,
     name: siteConfig.name,
     url: siteConfig.url,
-    potentialAction: {
-      "@type": "SearchAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: `${siteConfig.url}/search?q={search_term_string}`,
-      },
-      "query-input": "required name=search_term_string",
-    },
+    publisher: { "@id": ORGANIZATION_ID },
   };
 }
 
