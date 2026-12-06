@@ -54,8 +54,16 @@
     "copyright": "© 2025 PowerDon",
     "legal": {
       "terms": "Gebruiksvoorwaarden",
-      "privacy": "Privacybeleid"
+      "privacy": "Privacybeleid",
+      "cookieSettings": "Cookie-instellingen"
     }
+  },
+  "cookieBanner": {
+    "title": "Cookies op powerdon.nl",
+    "description": "We willen graag analytische cookies (Google Analytics) gebruiken om te zien hoe bezoekers onze website gebruiken, zodat we die kunnen verbeteren. We plaatsen ze alleen als je akkoord gaat. Je kunt je keuze altijd wijzigen via \"Cookie-instellingen\" onderaan de pagina.",
+    "privacyLink": "Privacybeleid",
+    "accept": "Accepteren",
+    "reject": "Weigeren"
   },
   "backLinks": {
     "advertising": "Terug naar adverteren",

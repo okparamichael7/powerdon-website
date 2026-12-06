@@ -5,6 +5,7 @@ import Image from "next/image";
 import { toast } from "sonner";
 import { LanguageSwitcher } from "@/components/language-switcher";
 import { trackButtonClick } from "@/lib/analytics";
+import { openCookieSettings } from "@/lib/consent";
 import { useTranslation } from "@/lib/i18n/useTranslation";
 
 export function Footer() {
@@ -142,6 +143,13 @@ export function Footer() {
                 >
                   {copy.footer.legal.privacy}
                 </Link>
+                <button
+                  type="button"
+                  onClick={openCookieSettings}
+                  className="text-gray-400 hover:text-white transition-colors"
+                >
+                  {copy.footer.legal.cookieSettings}
+                </button>
               </div>
             </div>
           </div>
