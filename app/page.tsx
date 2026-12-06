@@ -100,15 +100,6 @@ export default function PowerdonLanding() {
           >
             {copy.hero.subtitle}
           </h2>
-          <p
-            className={`text-lg text-gray-600 text-left max-w-2xl transition-all duration-1000 ease-out delay-1200 ${
-              logoLoaded
-                ? "opacity-100 translate-y-0"
-                : "opacity-0 translate-y-4"
-            }`}
-          >
-            {copy.hero.summary}
-          </p>
         </div>
 
         {/* CTA Buttons with Instant Navigation */}

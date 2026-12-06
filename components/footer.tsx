@@ -74,18 +74,6 @@ export function Footer() {
                 {copy.footer.navigation.advertising}
               </Link>
               <Link
-                href={href("/powerbankstation-festival")}
-                className="block text-white hover:text-gray-300 transition-colors font-medium tracking-wide text-xs"
-              >
-                {copy.footer.navigation.festivalStations}
-              </Link>
-              <Link
-                href={href("/kennisbank")}
-                className="block text-white hover:text-gray-300 transition-colors font-medium tracking-wide text-xs"
-              >
-                {copy.footer.navigation.guides}
-              </Link>
-              <Link
                 href={href("/about")}
                 className="block text-white hover:text-gray-300 transition-colors font-medium tracking-wide text-xs"
               >

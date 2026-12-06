@@ -43,8 +43,6 @@ export const enMessages = {
         advertising: "ADVERTISING",
         about: "ABOUT",
         contact: "CONTACT",
-        festivalStations: "FESTIVAL STATIONS",
-        guides: "KNOWLEDGE BASE",
       },
       social: {
         instagram: "INSTAGRAM",
@@ -82,8 +80,6 @@ export const enMessages = {
     hero: {
       title: "Fast charging & Instant visibility",
       subtitle: "In one compact form",
-      summary:
-        "Powerdon places free power bank stations with built-in LED screens at festivals and events in the Netherlands and Belgium.",
       advertisingCta: "Advertising on Powerdon",
       reserveCta: "Reserve a station",
       desktopVideoFallback: "Your browser does not support the video tag.",
@@ -813,6 +809,7 @@ export const enMessages = {
     },
     readMore: "Read article",
     backToIndex: "Back to the knowledge base",
+    moreTitle: "More articles",
     updatedLabel: "Updated",
     cta: {
       title: "Power bank stations at your event?",

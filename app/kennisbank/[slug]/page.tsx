@@ -8,7 +8,9 @@ import { StickyHeader } from "@/components/sticky-header";
 import { Footer } from "@/components/footer";
 import { useLocale, useTranslation } from "@/lib/i18n/useTranslation";
 import { trackButtonClick } from "@/lib/analytics";
+import { FESTIVAL_INFO_PATH } from "@/lib/festival-info";
 
+// Same layout as the Privacy Policy and Terms pages (components/legal-page.tsx)
 export default function GuideArticlePage() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const { slug } = useParams<{ slug: string }>();
@@ -29,41 +31,38 @@ export default function GuideArticlePage() {
     <div className="min-h-screen bg-white">
       <StickyHeader isMenuOpen={isMenuOpen} setIsMenuOpen={setIsMenuOpen} />
 
-      <article className="pt-40 pb-16 bg-white">
-        <div className="container mx-auto px-6">
-          <div className="max-w-3xl">
-            <Link
-              href={href("/kennisbank")}
-              className="text-sm text-gray-500 hover:text-black"
-            >
+      <div className="container mx-auto max-w-4xl px-6 py-12 pt-32">
+        <article className="prose prose-lg max-w-none">
+          <p className="mb-8 text-gray-600">
+            <Link href={href("/kennisbank")} className="hover:text-black">
               ← {copy.backToIndex}
             </Link>
-            <h1 className="mt-6 text-4xl lg:text-5xl font-light text-black leading-tight tracking-[-0.005em] mb-4">
-              {article.title}
-            </h1>
-            <p className="text-sm text-gray-500 mb-10">
-              {copy.updatedLabel}:{" "}
-              <time dateTime={article.updated}>{updated}</time>
-            </p>
-            <p className="text-xl text-gray-700 leading-relaxed mb-12">
-              {article.intro}
-            </p>
+          </p>
+          <h1 className="mb-8 text-4xl font-light text-black">
+            {article.title}
+          </h1>
+          <p className="mb-8 text-gray-600">
+            <strong>{copy.updatedLabel}:</strong>{" "}
+            <time dateTime={article.updated}>{updated}</time>
+          </p>
+          <p className="mb-8 leading-relaxed text-gray-700">{article.intro}</p>
 
+          <div className="space-y-8">
             {article.sections.map((section) => (
-              <section key={section.heading} className="mb-10">
-                <h2 className="text-2xl font-light text-black mb-4">
+              <section key={section.heading}>
+                <h2 className="mb-4 text-2xl font-semibold text-black">
                   {section.heading}
                 </h2>
                 {section.paragraphs.map((paragraph) => (
                   <p
                     key={paragraph}
-                    className="text-lg text-gray-600 leading-relaxed mb-4"
+                    className="mb-4 leading-relaxed text-gray-700"
                   >
                     {paragraph}
                   </p>
                 ))}
                 {section.bullets.length > 0 && (
-                  <ul className="list-disc pl-6 space-y-2 text-lg text-gray-600">
+                  <ul className="mb-4 list-disc space-y-2 pl-6 text-gray-700">
                     {section.bullets.map((bullet) => (
                       <li key={bullet}>{bullet}</li>
                     ))}
@@ -71,37 +70,43 @@ export default function GuideArticlePage() {
                 )}
               </section>
             ))}
+          </div>
 
-            <div className="mt-16 rounded-lg border border-gray-200 p-8 shadow-lg">
-              <h2 className="text-2xl font-light text-black mb-3">
-                {copy.cta.title}
-              </h2>
-              <p className="text-gray-600 mb-6">{copy.cta.description}</p>
-              <Link href={href("/powerbankstation-festival")}>
-                <Button
-                  onClick={() => trackButtonClick(`guide_cta_${article.slug}`)}
-                  className="bg-black text-white hover:bg-gray-800 px-8 py-3 font-medium"
-                >
-                  {copy.cta.button}
-                </Button>
-              </Link>
-            </div>
+          <div className="mt-12 mb-4 rounded-lg bg-gray-50 p-6">
+            <h2 className="mb-2 text-2xl font-semibold text-black">
+              {copy.cta.title}
+            </h2>
+            <p className="mb-6 text-gray-700">{copy.cta.description}</p>
+            <Button
+              onClick={() => {
+                trackButtonClick(`guide_cta_${article.slug}`);
+                window.location.href = href(FESTIVAL_INFO_PATH);
+              }}
+              className="bg-black text-white hover:bg-gray-800 px-8 py-3 font-medium"
+            >
+              {copy.cta.button}
+            </Button>
+          </div>
 
-            <ul className="mt-16 space-y-3">
+          <section className="mt-12 mb-16">
+            <h2 className="mb-4 text-2xl font-semibold text-black">
+              {copy.moreTitle}
+            </h2>
+            <ul className="mb-4 list-disc space-y-2 pl-6 text-gray-700">
               {others.map((item) => (
                 <li key={item.slug}>
                   <Link
                     href={href(`/kennisbank/${item.slug}`)}
-                    className="text-black underline underline-offset-4 hover:text-gray-600"
+                    className="underline underline-offset-4 hover:text-black"
                   >
                     {item.title}
                   </Link>
                 </li>
               ))}
             </ul>
-          </div>
-        </div>
-      </article>
+          </section>
+        </article>
+      </div>
 
       <Footer />
     </div>
