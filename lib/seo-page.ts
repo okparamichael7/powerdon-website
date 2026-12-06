@@ -13,6 +13,8 @@ const pagePaths: Record<PageKey, string> = {
   contact: "/contact",
   reserve: "/reserve",
   reserveForm: "/reserve/form",
+  festivalStations: "/powerbankstation-festival",
+  guides: "/kennisbank",
   privacy: "/privacy",
   terms: "/terms",
 };

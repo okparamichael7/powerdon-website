@@ -160,10 +160,10 @@ export const PilotTestingNotificationTemplate = ({
           {/* Footer */}
           <Section style={footer}>
             <Text style={footerText}>
-              PowerDon Pilot Team • Empowering Startups & Small Events
+              Powerdon Pilot Team • Empowering Startups & Small Events
             </Text>
             <Text style={footerCopyright}>
-              © {new Date().getFullYear()} PowerDon. All rights reserved.
+              © {new Date().getFullYear()} Powerdon. All rights reserved.
             </Text>
           </Section>
         </Container>

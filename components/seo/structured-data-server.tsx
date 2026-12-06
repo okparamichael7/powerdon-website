@@ -3,55 +3,56 @@ import {
   getLocalBusinessSchema,
   getServiceSchema,
   getWebSiteSchema,
+  siteConfig,
 } from "@/lib/seo";
-import type { Locale } from "@/lib/i18n/config";
+import { localizePath, type Locale } from "@/lib/i18n/config";
+import type { Messages } from "@/lib/i18n/messages/en";
 
 /**
  * Structured Data Component (Server Component)
- * Renders JSON-LD structured data for SEO
+ * Renders JSON-LD structured data for SEO and AI answer engines
  */
 export function StructuredDataServer({
   locale,
-  serviceDescription,
+  schemaCopy,
 }: {
   locale: Locale;
-  serviceDescription: string;
+  schemaCopy: Messages["seo"]["schema"];
 }) {
-  const organizationSchema = getOrganizationSchema();
-  const localBusinessSchema = getLocalBusinessSchema();
-  const serviceSchema = {
-    ...getServiceSchema(),
-    description: serviceDescription,
-    inLanguage: locale,
+  const pageUrl = (path: string) => {
+    const localized = localizePath(path, locale);
+    return `${siteConfig.url}${localized === "/" ? "" : localized}`;
   };
-  const websiteSchema = getWebSiteSchema();
+
+  const schemas = [
+    getOrganizationSchema(schemaCopy.organizationDescription),
+    getLocalBusinessSchema(schemaCopy.organizationDescription),
+    {
+      ...getServiceSchema({
+        ...schemaCopy.services.stations,
+        url: pageUrl("/reserve"),
+      }),
+      inLanguage: locale,
+    },
+    {
+      ...getServiceSchema({
+        ...schemaCopy.services.advertising,
+        url: pageUrl("/advertising"),
+      }),
+      inLanguage: locale,
+    },
+    { ...getWebSiteSchema(), inLanguage: locale },
+  ];
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(organizationSchema),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(localBusinessSchema),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(serviceSchema),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({ ...websiteSchema, inLanguage: locale }),
-        }}
-      />
+      {schemas.map((schema, index) => (
+        <script
+          key={index}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      ))}
     </>
   );
 }

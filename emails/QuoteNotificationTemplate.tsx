@@ -160,10 +160,10 @@ export const QuoteNotificationTemplate = ({
           {/* Footer */}
           <Section style={footer}>
             <Text style={footerText}>
-              PowerDon Advertising Team • Premium Charging Solutions
+              Powerdon Advertising Team • Premium Charging Solutions
             </Text>
             <Text style={footerCopyright}>
-              © {new Date().getFullYear()} PowerDon. All rights reserved.
+              © {new Date().getFullYear()} Powerdon. All rights reserved.
             </Text>
           </Section>
         </Container>

@@ -2,7 +2,8 @@
   "hero": {
     "title": "Moeiteloos opladen & maximale zichtbaarheid",
     "subtitle": "samengebracht in één slimme oplossing",
-    "advertisingCta": "Adverteren op PowerDon",
+    "summary": "Powerdon plaatst gratis powerbankstations met LED-scherm op festivals en evenementen in Nederland en België.",
+    "advertisingCta": "Adverteren op Powerdon",
     "reserveCta": "Reserveer een station",
     "desktopVideoFallback": "Je browser ondersteunt de videotag niet.",
     "mobileVideoFallback": "Je browser ondersteunt de videotag niet."
@@ -26,11 +27,11 @@
     }
   ],
   "gallery": {
-    "firstAlt": "PowerDon-powerbanks en laadaccessoires",
-    "secondAlt": "PowerDon-laadstation op een evenement met schermweergave"
+    "firstAlt": "Powerdon-powerbanks en laadaccessoires",
+    "secondAlt": "Powerdon-laadstation op een evenement met schermweergave"
   },
   "whyChoose": {
-    "title": "Waarom kiezen voor PowerDon?",
+    "title": "Waarom kiezen voor Powerdon?",
     "items": [
       {
         "title": "Sterke merkzichtbaarheid",

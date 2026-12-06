@@ -9,23 +9,23 @@ export const legalMessages = {
       {
         title: "1. Introduction",
         paragraphs: [
-          "PowerDon B.V. processes personal data to operate its charging, advertising, and event services in a reliable and secure way.",
+          "Powerdon processes personal data to operate its charging, advertising, and event services in a reliable and secure way.",
           "This policy explains what information we collect, why we use it, how long we keep it, and what rights you have under the GDPR and applicable Dutch privacy law.",
         ],
       },
       {
         title: "2. Data controller",
         cardLines: [
-          "PowerDon B.V.",
-          "Herengracht 123",
-          "1015 BG Amsterdam",
+          "Powerdon",
+          "Luzacstraat 7A01",
+          "3038 VT Rotterdam",
           "The Netherlands",
-          "privacy@powerdon.com",
-          "+31 (0)20 123 4567",
-          "Chamber of Commerce: 12345678",
+          "support@powerdon.nl",
+          "+31 6 13071536",
+          "Chamber of Commerce (KvK): 86755080",
         ],
         paragraphs: [
-          "PowerDon B.V. is responsible for the processing of your personal data described in this policy.",
+          "Powerdon is responsible for the processing of your personal data described in this policy.",
         ],
       },
       {
@@ -127,7 +127,7 @@ export const legalMessages = {
       {
         title: "10. Contact",
         paragraphs: [
-          "Questions about this Privacy Policy or requests about your personal data can be sent to privacy@powerdon.com. For general commercial inquiries, you can also use the contact form on this website.",
+          "Questions about this Privacy Policy or requests about your personal data can be sent to support@powerdon.nl. For general commercial inquiries, you can also use the contact form on this website.",
         ],
       },
     ],
@@ -142,14 +142,14 @@ export const legalMessages = {
       {
         title: "1. Scope",
         paragraphs: [
-          "These Terms of Use apply to your access to and use of the PowerDon website, charging solutions, advertising offerings, and related business services.",
+          "These Terms of Use apply to your access to and use of the Powerdon website, charging solutions, advertising offerings, and related business services.",
           "By using our services or submitting a request through this site, you agree to these terms and to our Privacy Policy.",
         ],
       },
       {
         title: "2. Services",
         paragraphs: [
-          "PowerDon provides portable charging infrastructure, event and venue partnerships, and advertising opportunities on charging assets and related media surfaces.",
+          "Powerdon provides portable charging infrastructure, event and venue partnerships, and advertising opportunities on charging assets and related media surfaces.",
         ],
         list: [
           "Station reservations and event deployments",
@@ -192,7 +192,7 @@ export const legalMessages = {
       {
         title: "5. Acceptable use",
         paragraphs: [
-          "You may not use our services, stations, website, or campaign assets in a way that is unlawful, unsafe, misleading, or harmful to PowerDon, its partners, or end users.",
+          "You may not use our services, stations, website, or campaign assets in a way that is unlawful, unsafe, misleading, or harmful to Powerdon, its partners, or end users.",
         ],
         list: [
           "Do not interfere with the operation or security of our website or hardware",
@@ -204,13 +204,13 @@ export const legalMessages = {
         title: "6. Fees, payment, and damage",
         paragraphs: [
           "Unless stated otherwise in a separate agreement, invoiced amounts must be paid within the agreed payment term. Late payment may lead to suspension, recovery measures, or additional costs where permitted by law.",
-          "You may be responsible for loss or damage resulting from misuse of PowerDon equipment, branded materials, or event infrastructure under your control.",
+          "You may be responsible for loss or damage resulting from misuse of Powerdon equipment, branded materials, or event infrastructure under your control.",
         ],
       },
       {
         title: "7. Intellectual property",
         paragraphs: [
-          "All intellectual property rights in the website, branding, designs, copy, software, and operating materials remain with PowerDon or its licensors unless agreed otherwise in writing.",
+          "All intellectual property rights in the website, branding, designs, copy, software, and operating materials remain with Powerdon or its licensors unless agreed otherwise in writing.",
           "Any customer-provided material remains the property of the customer, but you grant us the rights needed to review, adapt, and use that material for the requested project.",
         ],
       },
@@ -218,7 +218,7 @@ export const legalMessages = {
         title: "8. Availability and liability",
         paragraphs: [
           "We aim to provide accurate information and reliable services, but we cannot guarantee uninterrupted availability of the website or every operational deployment scenario.",
-          "To the maximum extent permitted by law, PowerDon is not liable for indirect or consequential damages, including loss of profit, data, goodwill, or event interruption. Our direct liability is limited to the amount paid for the relevant service, unless mandatory law provides otherwise.",
+          "To the maximum extent permitted by law, Powerdon is not liable for indirect or consequential damages, including loss of profit, data, goodwill, or event interruption. Our direct liability is limited to the amount paid for the relevant service, unless mandatory law provides otherwise.",
         ],
       },
       {
@@ -232,7 +232,7 @@ export const legalMessages = {
         title: "10. Governing law and contact",
         paragraphs: [
           "These terms are governed by Dutch law. Disputes will be submitted to the competent court in the Netherlands unless mandatory law requires another forum.",
-          "Questions about these terms can be sent to info@powerdon.com.",
+          "Questions about these terms can be sent to support@powerdon.nl.",
         ],
       },
     ],

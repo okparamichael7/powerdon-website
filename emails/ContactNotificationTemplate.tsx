@@ -159,10 +159,10 @@ export const ContactNotificationTemplate = ({
               </Link>
             </div> */}
             <Text style={footerText}>
-              This message was sent via the PowerDon contact form.
+              This message was sent via the Powerdon contact form.
             </Text>
             <Text style={footerCopyright}>
-              © {new Date().getFullYear()} PowerDon. All rights reserved.
+              © {new Date().getFullYear()} Powerdon. All rights reserved.
             </Text>
           </Section>
         </Container>

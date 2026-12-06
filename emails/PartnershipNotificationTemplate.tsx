@@ -242,7 +242,7 @@ export const PartnershipNotificationTemplate = ({
           {/* Footer */}
           <Section style={footer}>
             <Text style={footerText}>
-              PowerDon Partnership Team • Response within 48 hours
+              Powerdon Partnership Team • Response within 48 hours
             </Text>
             {typeof trustScore === "number" && (
               <Text style={footerText}>
@@ -251,7 +251,7 @@ export const PartnershipNotificationTemplate = ({
               </Text>
             )}
             <Text style={footerCopyright}>
-              © {new Date().getFullYear()} PowerDon. All rights reserved.
+              © {new Date().getFullYear()} Powerdon. All rights reserved.
             </Text>
           </Section>
         </Container>

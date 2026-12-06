@@ -18,9 +18,9 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return generateSEOMetadata({
     locale,
-    title: siteConfig.name,
+    title: messages.seo.pages.home.title,
     description: messages.seo.pages.home.description,
-    keywords: [...messages.seo.site.keywords],
+    keywords: [...messages.seo.pages.home.keywords],
   });
 }
 
@@ -38,7 +38,7 @@ export default async function RootLayout({
       <head>
         <StructuredDataServer
           locale={locale}
-          serviceDescription={messages.seo.schema.serviceDescription}
+          schemaCopy={messages.seo.schema}
         />
       </head>
       <body className={helveticaFont}>

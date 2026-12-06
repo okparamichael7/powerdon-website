@@ -1,0 +1,97 @@
+{
+  "hero": {
+    "title": "Powerbankstation op je festival of evenement",
+    "subtitle": "Gratis voor organisatoren. Wij leveren, installeren en beheren alles, en jij deelt mee in de omzet.",
+    "imageAlt": "Powerdon-powerbankstation met LED-scherm"
+  },
+  "intro": "Bezoekers gebruiken hun telefoon voor tickets, cashless betalen, vrienden terugvinden en het delen van hun dag. Is de batterij leeg, dan is hun festivaldag dat ook. Powerdon plaatst selfservice powerbankverhuurstations met ingebouwd LED-scherm op festivals en evenementen in Nederland en België, zonder kosten voor jou.",
+  "howItWorks": {
+    "title": "Zo werkt het",
+    "steps": [
+      {
+        "title": "1. Vraag een station aan",
+        "description": "Vul het aanvraagformulier in met de gegevens van je evenement. Je ontvangt binnen 24 uur een voorstel."
+      },
+      {
+        "title": "2. Wij plaatsen het",
+        "description": "We leveren en installeren de stations in minder dan 20 minuten, zonder aanpassingen aan je terreinindeling."
+      },
+      {
+        "title": "3. Bezoekers huren",
+        "description": "Bezoekers huren aan het station een volle powerbank voor €1 per 10 minuten, nemen hem mee en leveren hem daarna weer in bij een station."
+      },
+      {
+        "title": "4. Jij verdient mee",
+        "description": "Je ontvangt een deel van de verhuuromzet. Het LED-scherm toont advertenties van merken en jouw eigen berichten aan bezoekers."
+      }
+    ]
+  },
+  "cost": {
+    "title": "Wat kost het?",
+    "paragraphs": [
+      "Voor jou als organisator: €0. Geen aanschaf, geen huur en geen eigen personeel. Powerdon regelt levering, installatie, opladen en ophalen.",
+      "Bezoekers betalen €1 per 10 minuten gebruik. Jij deelt mee in die verhuuromzet."
+    ]
+  },
+  "specsTitle": "In het kort",
+  "specs": [
+    { "label": "Kosten voor organisatoren", "value": "€0, met omzetdeling" },
+    { "label": "Prijs voor bezoekers", "value": "€1 per 10 minuten" },
+    { "label": "Capaciteit", "value": "48 of 64 powerbanks per station" },
+    { "label": "Opbouw", "value": "Minder dan 20 minuten, geen aanpassingen aan je terrein" },
+    { "label": "Scherm", "value": "Ingebouwd LED-scherm" },
+    { "label": "Gebied", "value": "Nederland en België" }
+  ],
+  "screen": {
+    "title": "Een scherm dat voor jouw evenement werkt",
+    "paragraphs": [
+      "Elk station heeft een ingebouwd LED-scherm. Merken en sponsors adverteren erop en bereiken bezoekers terwijl ze wachten en opladen.",
+      "Je kunt het scherm ook gebruiken voor je eigen berichten, zoals het programma, de route of een herinnering om bekers in te leveren."
+    ]
+  },
+  "events": {
+    "title": "Hier stonden we in 2026",
+    "list": [
+      "House Garden",
+      "Fawaka Fest (Den Haag)",
+      "Myrch Fest",
+      "Hoorn zingt Hollands",
+      "Outdoor Stereo",
+      "ZAZU (Antwerpen)"
+    ]
+  },
+  "faqTitle": "Veelgestelde vragen",
+  "faqs": [
+    {
+      "question": "Wat kost een Powerdon-station voor de organisator?",
+      "answer": "Niets. Powerdon levert, installeert en beheert de stations kosteloos, en jij ontvangt een deel van de verhuuromzet."
+    },
+    {
+      "question": "Wat betalen bezoekers?",
+      "answer": "Bezoekers betalen €1 per 10 minuten voor een volle powerbank, die ze meenemen en daarna weer inleveren bij een station."
+    },
+    {
+      "question": "Hoeveel powerbanks zitten er in een station?",
+      "answer": "Een station heeft 48 of 64 powerbanks, afhankelijk van het model."
+    },
+    {
+      "question": "Hoe lang duurt de opbouw?",
+      "answer": "De installatie duurt minder dan 20 minuten en vraagt geen aanpassingen aan je terreinindeling."
+    },
+    {
+      "question": "Wat komt er op het scherm?",
+      "answer": "Advertenties van merken en sponsors, en je eigen berichten aan bezoekers, zoals het programma of praktische informatie."
+    },
+    {
+      "question": "Werken jullie ook in België?",
+      "answer": "Ja. Powerdon plaatst stations in Nederland en België."
+    }
+  ],
+  "cta": {
+    "title": "Een station op jouw evenement?",
+    "description": "Vertel ons over je evenement en ontvang binnen 24 uur een voorstel.",
+    "reserve": "Station aanvragen",
+    "advertise": "Adverteren op onze schermen"
+  },
+  "guidesLink": "Lees meer in onze kennisbank"
+}
