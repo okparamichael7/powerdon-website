@@ -21,7 +21,7 @@ export async function sendContactEmail(values: any) {
     const { firstName, lastName, email, phone, company, subject, message } =
       values;
     const { data, error } = await resend.emails.send({
-      from: `PowerDon <${process.env.FROM_EMAIL!}>`,
+      from: `Powerdon <${process.env.FROM_EMAIL!}>`,
       to: process.env.TO_EMAIL!,
       subject: `Contact Form Submission: ${subject}`,
       react: ContactNotificationTemplate({
@@ -52,7 +52,7 @@ export async function sendContactConfirmationEmail(
     const messages = await getTranslations(locale);
 
     const { data, error } = await resend.emails.send({
-      from: `PowerDon <${process.env.FROM_EMAIL!}>`,
+      from: `Powerdon <${process.env.FROM_EMAIL!}>`,
       to: email,
       subject: `${messages.emails.subjects.contact} 💬`,
       react: ConfirmationTemplate({
@@ -125,7 +125,7 @@ export async function sendPartnershipEmail(
 
     // Send to admin
     const adminEmail = await resend.emails.send({
-      from: `PowerDon <${process.env.FROM_EMAIL!}>`,
+      from: `Powerdon <${process.env.FROM_EMAIL!}>`,
       to: process.env.TO_EMAIL!,
       subject: trust
         ? `${trustPrefix} [${requestId}] Partnership application: ${eventName} (trust ${trust.score}/100)`
@@ -171,7 +171,7 @@ export async function sendPartnershipEmail(
       ...visibleFields
     } = values;
     const confirmationEmail = await resend.emails.send({
-      from: `PowerDon <${process.env.FROM_EMAIL!}>`,
+      from: `Powerdon <${process.env.FROM_EMAIL!}>`,
       to: email,
       subject: `[${requestId}] ${messages.emails.subjects.partnership} 🤝`,
       react: ConfirmationTemplate({
@@ -220,7 +220,7 @@ export async function sendAdvertisingEmail(
 
     // Send to admin
     const adminEmail = await resend.emails.send({
-      from: `PowerDon <${process.env.FROM_EMAIL!}>`,
+      from: `Powerdon <${process.env.FROM_EMAIL!}>`,
       to: process.env.TO_EMAIL!,
       subject: `[${requestId}] Campaign Quote Request Received`,
       react: QuoteNotificationTemplate({
@@ -242,7 +242,7 @@ export async function sendAdvertisingEmail(
     // Send confirmation to user
     const messages = await getTranslations(locale);
     const confirmationEmail = await resend.emails.send({
-      from: `PowerDon <${process.env.FROM_EMAIL!}>`,
+      from: `Powerdon <${process.env.FROM_EMAIL!}>`,
       to: email,
       subject: `[${requestId}] ${messages.emails.subjects.advertising} 📈`,
       react: ConfirmationTemplate({
@@ -285,7 +285,7 @@ export async function sendPilotTestingEmail(
 
     // Send to admin
     const adminEmail = await resend.emails.send({
-      from: `PowerDon <${process.env.FROM_EMAIL!}>`,
+      from: `Powerdon <${process.env.FROM_EMAIL!}>`,
       to: process.env.TO_EMAIL!,
       subject: `[${requestId}] Pilot Testing Request Received`,
       react: PilotTestingNotificationTemplate({
@@ -307,7 +307,7 @@ export async function sendPilotTestingEmail(
     // Send confirmation to user
     const messages = await getTranslations(locale);
     const confirmationEmail = await resend.emails.send({
-      from: `PowerDon <${process.env.FROM_EMAIL!}>`,
+      from: `Powerdon <${process.env.FROM_EMAIL!}>`,
       to: email,
       subject: `[${requestId}] ${messages.emails.subjects.pilotTesting} 🚀`,
       react: ConfirmationTemplate({

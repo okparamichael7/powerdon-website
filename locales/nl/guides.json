@@ -1,0 +1,193 @@
+{
+  "index": {
+    "title": "Kennisbank",
+    "intro": "Praktische antwoorden voor festival- en eventorganisatoren over telefoons opladen, powerbankstations en adverteren op evenementen."
+  },
+  "readMore": "Lees artikel",
+  "backToIndex": "Terug naar de kennisbank",
+  "updatedLabel": "Bijgewerkt",
+  "cta": {
+    "title": "Powerbankstations op jouw evenement?",
+    "description": "Powerdon plaatst ze gratis, beheert ze voor je en deelt de omzet met je.",
+    "button": "Bekijk hoe het werkt"
+  },
+  "articles": [
+    {
+      "slug": "telefoon-opladen-op-festival",
+      "updated": "2026-12-06",
+      "title": "Hoe regel je telefoon opladen op je festival?",
+      "description": "Een praktische checklist voor organisatoren: waarom opladen belangrijk is, waar je oplaadpunten plaatst en hoe bezoekers ze vinden.",
+      "intro": "Tickets, cashless betalen, plattegrond, vrienden terugvinden: op een festival loopt bijna alles via de telefoon. Een lege batterij betekent een bezoeker die niet kan betalen, zijn groep niet terugvindt en eerder vertrekt. Telefoon opladen regelen hoort daarom bij een goede bezoekerservaring. Zo pak je het aan.",
+      "sections": [
+        {
+          "heading": "1. Schat de behoefte in",
+          "paragraphs": [
+            "Hoe langer de dag en hoe meer je leunt op cashless betalen en een app, hoe meer bezoekers willen opladen. Meerdaagse evenementen en festivals met camping hebben meer capaciteit nodig dan een middagevenement."
+          ],
+          "bullets": [
+            "Hoe lang zijn bezoekers op het terrein?",
+            "Betalen ze cashless of met een app?",
+            "Is er een camping of een meerdaags programma?"
+          ]
+        },
+        {
+          "heading": "2. Kies de juiste oplossing",
+          "paragraphs": [
+            "Er zijn grofweg drie opties: vaste oplaadpunten met kabels, oplaadkluisjes en powerbankverhuur. Bij powerbankverhuur nemen bezoekers een volle powerbank mee en hoeven ze niet bij een stopcontact te wachten, dus blijven ze bij het programma."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "3. Kies zichtbare plekken",
+          "paragraphs": [
+            "Zet stations waar bezoekers toch al langskomen of wachten, zodat ze ze zonder zoeken vinden."
+          ],
+          "bullets": [
+            "Bij de ingang en uitgang",
+            "Bij food en drinks",
+            "In chill-out- en zitgebieden",
+            "Bij het infopunt"
+          ]
+        },
+        {
+          "heading": "4. Vertel het je bezoekers",
+          "paragraphs": [
+            "Noem opladen in je festival-FAQ, je app en op de plattegrond. Bezoekers die vooraf weten dat ze op het terrein kunnen opladen, komen met minder zorgen en blijven langer."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "5. Maak duidelijke afspraken",
+          "paragraphs": [
+            "Spreek met je leverancier af wie levert, installeert, oplaadt en ophaalt, en hoe de omzet wordt verdeeld. Bij Powerdon is plaatsing gratis: wij leveren, installeren en beheren de stations en jij deelt mee in de verhuuromzet."
+          ],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "slug": "kosten-powerbankstation-festival",
+      "updated": "2026-12-06",
+      "title": "Wat kost een powerbankstation op een festival?",
+      "description": "De prijsmodellen voor powerbankstations op evenementen uitgelegd: vaste huur per station of gratis plaatsing met omzetdeling.",
+      "intro": "Wat een powerbankstation op je festival kost, hangt vooral af van het model dat je leverancier hanteert. Grofweg zijn er twee.",
+      "sections": [
+        {
+          "heading": "Model 1: vaste huurprijs per station",
+          "paragraphs": [
+            "Je betaalt een vast bedrag per station per evenement. De leverancier geeft de omzet van bezoekers soms aan jou door, soms houdt hij die zelf. Bij sommige aanbieders loopt de prijs per station op tot meer dan €1.500 exclusief btw. Het is voorspelbaar, maar jij draagt het risico als bezoekers de stations minder gebruiken dan verwacht."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Model 2: gratis plaatsing met omzetdeling",
+          "paragraphs": [
+            "De leverancier plaatst de stations gratis en verdient aan de verhuur. Jij als organisator krijgt een deel van die omzet. Je hebt geen kosten en geen risico, en je verdient toch aan elke verhuur. Dit is het model dat Powerdon gebruikt."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wat betalen bezoekers?",
+          "paragraphs": [
+            "Bezoekers betalen per gebruiksperiode. Bij Powerdon is dat €1 per 10 minuten. Vraag elke leverancier wat bezoekers betalen en of de powerbank bij elk station op het terrein kan worden ingeleverd."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Vragen om elke leverancier te stellen",
+          "paragraphs": [],
+          "bullets": [
+            "Zijn levering, installatie en ophalen inbegrepen?",
+            "Wie laadt en controleert de powerbanks tijdens het evenement?",
+            "Hoeveel powerbanks zitten er in een station?",
+            "Hoe wordt de omzet verdeeld en wanneer wordt die uitbetaald?",
+            "Kan het station gebruikt worden voor berichten of sponsors?"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "oplaadpunt-kluisjes-of-powerbankverhuur",
+      "updated": "2026-12-06",
+      "title": "Oplaadpunt, kluisjes of powerbankverhuur: wat werkt het best?",
+      "description": "De drie manieren om telefoons op te laden op evenementen vergeleken, met de voor- en nadelen voor organisatoren en bezoekers.",
+      "intro": "Wil je bezoekers op je evenement hun telefoon laten opladen? Dit zijn de drie meest gebruikte opties, en wanneer welke past.",
+      "sections": [
+        {
+          "heading": "Vaste oplaadpunten",
+          "paragraphs": [
+            "Tafels of zuilen met kabels waar bezoekers ter plekke hun telefoon opladen. Goedkoop en eenvoudig, maar bezoekers moeten erbij blijven tijdens het opladen. Dat geeft wachtrijen en houdt mensen weg van het programma."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Oplaadkluisjes",
+          "paragraphs": [
+            "Bezoekers laten hun telefoon opladen in een afgesloten vakje. Handig op een congres, minder op een festival: bezoekers zijn een tijd hun telefoon kwijt, en kluisjes vragen ruimte en stroom."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Powerbankverhuur",
+          "paragraphs": [
+            "Bezoekers huren aan een station een volle powerbank en nemen die mee. Ze houden hun telefoon bij zich en blijven bij het programma, en een station neemt weinig ruimte in. Een station met scherm kan bovendien advertenties of je eigen berichten tonen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wat past bij jouw evenement?",
+          "paragraphs": [],
+          "bullets": [
+            "Kort evenement binnen met veel zitplekken: oplaadpunten kunnen volstaan.",
+            "Congres of beurs waar mensen langer zitten: kluisjes werken goed.",
+            "Festival of buitenevenement waar mensen blijven bewegen: powerbankverhuur past het best."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "adverteren-op-festivals",
+      "updated": "2026-12-06",
+      "title": "Adverteren op festivals: mogelijkheden en waar de prijs van afhangt",
+      "description": "Een overzicht van advertentiemogelijkheden op festivals en evenementen, van sponsoring tot digitale schermen, en wat de prijs bepaalt.",
+      "intro": "Festivals brengen een groot, betrokken publiek samen op één plek. Voor merken is dat een goed moment om zichtbaar te zijn. Dit zijn de belangrijkste mogelijkheden.",
+      "sections": [
+        {
+          "heading": "Advertentiemogelijkheden op festivals",
+          "paragraphs": [],
+          "bullets": [
+            "Sponsoring van een podium, area of het hele evenement",
+            "Sampling en merkactivaties op het terrein",
+            "Items in je huisstijl, zoals bekers, polsbandjes of laadstations",
+            "Digitale schermen op het terrein",
+            "Social media en de festival-app"
+          ]
+        },
+        {
+          "heading": "Waarom digitale schermen werken",
+          "paragraphs": [
+            "Schermen bereiken bezoekers op momenten dat ze aandacht over hebben: tijdens het wachten, eten of opladen. Campagnes zijn tijdens het evenement aan te passen, bijvoorbeeld per dagdeel of per act. De laadstations van Powerdon hebben elk een ingebouwd LED-scherm, precies waar bezoekers stoppen om hun telefoon op te laden."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Waar hangt de prijs van af?",
+          "paragraphs": [],
+          "bullets": [
+            "Het aantal bezoekers en de duur van het evenement",
+            "Het aantal schermen en hun locaties",
+            "Hoe vaak je advertentie te zien is, en of je de enige adverteerder bent",
+            "Of je zelf de creatie aanlevert of die laat maken"
+          ]
+        },
+        {
+          "heading": "Adverteren op de schermen van Powerdon",
+          "paragraphs": [
+            "Vraag een offerte aan met je doelgroep, gewenste evenementen en periode, en we maken een voorstel dat past."
+          ],
+          "bullets": []
+        }
+      ]
+    }
+  ]
+}

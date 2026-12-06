@@ -9,7 +9,7 @@ import {
 
 /**
  * SEO Configuration and Utilities
- * Centralized SEO management for PowerDon website
+ * Centralized SEO management for Powerdon website
  */
 
 // Base URL. www.powerdon.nl is the primary domain on Vercel (powerdon.nl
@@ -19,7 +19,7 @@ const SITE_URL = (
 ).replace(/\/$/, "");
 
 export const siteConfig = {
-  name: "PowerDon",
+  name: "Powerdon",
   url: SITE_URL,
   // 1200x630 social preview image
   ogImage: "/images/og-powerdon.png",
@@ -39,18 +39,17 @@ export const siteConfig = {
     },
   },
   organization: {
-    name: "PowerDon B.V.",
-    legalName: "PowerDon B.V.",
+    name: "Powerdon",
     url: SITE_URL,
     logo: `${SITE_URL}/images/powerdon-logo-black.png`,
     foundingDate: "2024",
-    // Only profiles that actually belong to PowerDon
+    // Only profiles that actually belong to Powerdon
     sameAs: [
       "https://www.linkedin.com/company/powerdon/",
       "https://www.instagram.com/powerdon.nl/",
     ],
   },
-  // Countries where PowerDon operates (ISO 3166-1)
+  // Countries where Powerdon operates (ISO 3166-1)
   areaServed: ["NL", "BE"],
   knowsAbout: [
     "Power bank rental stations",
@@ -175,8 +174,7 @@ export function getOrganizationSchema(description?: string) {
     "@type": "Organization",
     "@id": ORGANIZATION_ID,
     name: siteConfig.name,
-    alternateName: "Powerdon",
-    legalName: siteConfig.organization.legalName,
+    alternateName: "PowerDon",
     ...(description ? { description } : {}),
     knowsAbout: siteConfig.knowsAbout,
     areaServed: siteConfig.areaServed,

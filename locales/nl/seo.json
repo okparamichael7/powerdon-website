@@ -1,6 +1,6 @@
 {
   "site": {
-    "description": "PowerDon plaatst powerbankverhuurstations met ingebouwd LED-reclamescherm op festivals en evenementen in Nederland en België. Gratis voor organisatoren, met omzetdeling.",
+    "description": "Powerdon plaatst powerbankverhuurstations met ingebouwd LED-reclamescherm op festivals en evenementen in Nederland en België. Gratis voor organisatoren, met omzetdeling.",
     "keywords": [
       "powerbankstation huren",
       "powerbank verhuur festival",
@@ -26,9 +26,9 @@
     },
     "about": {
       "title": "Over ons – powerbankverhuur uit Rotterdam",
-      "description": "PowerDon uit Rotterdam houdt festival- en eventbezoekers opgeladen met powerbankverhuurstations, terwijl merken hen bereiken via ingebouwde LED-schermen.",
+      "description": "Powerdon uit Rotterdam houdt festival- en eventbezoekers opgeladen met powerbankverhuurstations, terwijl merken hen bereiken via ingebouwde LED-schermen.",
       "keywords": [
-        "over PowerDon",
+        "over Powerdon",
         "powerbankverhuur bedrijf",
         "eventtechnologie Rotterdam",
         "opladen op festivals"
@@ -36,7 +36,7 @@
     },
     "advertising": {
       "title": "Adverteren op festivals via LED-schermen",
-      "description": "Adverteer op de LED-schermen van PowerDon op festivals en evenementen. Bereik bezoekers terwijl ze wachten en hun telefoon opladen, met campagnes die je realtime aanpast.",
+      "description": "Adverteer op de LED-schermen van Powerdon op festivals en evenementen. Bereik bezoekers terwijl ze wachten en hun telefoon opladen, met campagnes die je realtime aanpast.",
       "keywords": [
         "adverteren op festivals",
         "LED-scherm reclame evenement",
@@ -47,7 +47,7 @@
     },
     "advertisingQuote": {
       "title": "Offerte voor adverteren op festivalschermen",
-      "description": "Vraag een offerte aan voor adverteren op de LED-schermen van PowerDon op festivals en evenementen: schermreclame, stations in jouw huisstijl en samenwerkingen.",
+      "description": "Vraag een offerte aan voor adverteren op de LED-schermen van Powerdon op festivals en evenementen: schermreclame, stations in jouw huisstijl en samenwerkingen.",
       "keywords": [
         "offerte adverteren festival",
         "prijzen schermreclame evenement",
@@ -56,16 +56,16 @@
     },
     "contact": {
       "title": "Contact – powerbankstation aanvragen",
-      "description": "Vragen over een powerbankstation op je evenement of adverteren op onze schermen? Neem contact op met PowerDon in Rotterdam via e-mail, telefoon of het formulier.",
+      "description": "Vragen over een powerbankstation op je evenement of adverteren op onze schermen? Neem contact op met Powerdon in Rotterdam via e-mail, telefoon of het formulier.",
       "keywords": [
-        "contact PowerDon",
+        "contact Powerdon",
         "powerbankstation aanvragen",
         "oplaadstation evenement aanvragen"
       ]
     },
     "reserve": {
       "title": "Powerbankstation op je festival of evenement",
-      "description": "Gratis PowerDon-powerbankverhuurstations op je festival of evenement. Wij leveren, installeren en beheren alles, jij deelt mee in de verhuuromzet.",
+      "description": "Gratis Powerdon-powerbankverhuurstations op je festival of evenement. Wij leveren, installeren en beheren alles, jij deelt mee in de verhuuromzet.",
       "keywords": [
         "powerbankstation festival",
         "powerbank verhuur evenement",
@@ -82,9 +82,29 @@
         "oplaadstation festival boeken"
       ]
     },
+    "festivalStations": {
+      "title": "Gratis powerbankstation op je festival",
+      "description": "Gratis powerbankverhuurstations op je festival of evenement. Wij leveren, installeren en beheren; bezoekers betalen €1 per 10 minuten en jij deelt mee in de omzet.",
+      "keywords": [
+        "powerbankstation festival",
+        "powerbankstation huren",
+        "powerbank verhuur festival",
+        "telefoon opladen festival",
+        "gratis oplaadstation evenement"
+      ]
+    },
+    "guides": {
+      "title": "Kennisbank voor festival- en eventorganisatoren",
+      "description": "Praktische artikelen voor organisatoren over telefoons opladen, powerbankstations en adverteren op festivals en evenementen.",
+      "keywords": [
+        "telefoon opladen festival",
+        "kosten powerbankstation",
+        "adverteren op festivals"
+      ]
+    },
     "privacy": {
       "title": "Privacybeleid",
-      "description": "Privacybeleid van PowerDon. Lees hoe we je persoonsgegevens verzamelen, gebruiken en beschermen volgens de AVG en Nederlandse privacywetgeving.",
+      "description": "Privacybeleid van Powerdon. Lees hoe we je persoonsgegevens verzamelen, gebruiken en beschermen volgens de AVG en Nederlandse privacywetgeving.",
       "keywords": [
         "privacybeleid",
         "gegevensbescherming",
@@ -94,7 +114,7 @@
     },
     "terms": {
       "title": "Gebruiksvoorwaarden",
-      "description": "Gebruiksvoorwaarden van PowerDon. Lees onze voorwaarden voor het gebruik van PowerDon-laadstations, powerbankverhuur en aanverwante diensten.",
+      "description": "Gebruiksvoorwaarden van Powerdon. Lees onze voorwaarden voor het gebruik van Powerdon-laadstations, powerbankverhuur en aanverwante diensten.",
       "keywords": [
         "gebruiksvoorwaarden",
         "algemene voorwaarden",
@@ -104,18 +124,18 @@
     }
   },
   "schema": {
-    "serviceDescription": "Selfservice powerbankverhuurstations met ingebouwd LED-reclamescherm voor festivals en evenementen, geleverd, geïnstalleerd en beheerd door PowerDon.",
-    "organizationDescription": "PowerDon is een bedrijf uit Rotterdam dat selfservice powerbankverhuurstations met ingebouwd LED-reclamescherm plaatst op festivals en evenementen in Nederland en België. Plaatsing is gratis voor organisatoren, die meedelen in de verhuuromzet, en merken kunnen adverteren op de schermen.",
+    "serviceDescription": "Selfservice powerbankverhuurstations met ingebouwd LED-reclamescherm voor festivals en evenementen, geleverd, geïnstalleerd en beheerd door Powerdon.",
+    "organizationDescription": "Powerdon is een bedrijf uit Rotterdam dat selfservice powerbankverhuurstations met ingebouwd LED-reclamescherm plaatst op festivals en evenementen in Nederland en België. Plaatsing is gratis voor organisatoren, die meedelen in de verhuuromzet, en merken kunnen adverteren op de schermen.",
     "services": {
       "stations": {
         "name": "Powerbankverhuurstations voor festivals en evenementen",
         "serviceType": "Powerbankverhuurstation",
-        "description": "Selfservice powerbankverhuurstations op festivals en evenementen, geleverd, geïnstalleerd en beheerd door PowerDon. Gratis voor organisatoren, met een deel van de verhuuromzet."
+        "description": "Selfservice powerbankverhuurstations op festivals en evenementen, geleverd, geïnstalleerd en beheerd door Powerdon. Gratis voor organisatoren, met een deel van de verhuuromzet."
       },
       "advertising": {
         "name": "Adverteren op LED-schermen op festivals en evenementen",
         "serviceType": "Eventreclame op digitale schermen",
-        "description": "Merken adverteren op de ingebouwde LED-schermen van de PowerDon-laadstations en bereiken bezoekers terwijl ze hun telefoon opladen."
+        "description": "Merken adverteren op de ingebouwde LED-schermen van de Powerdon-laadstations en bereiken bezoekers terwijl ze hun telefoon opladen."
       }
     }
   }

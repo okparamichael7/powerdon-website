@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 import { localizePath } from "@/lib/i18n/config";
 import { siteConfig } from "@/lib/seo";
+import { enMessages } from "@/lib/i18n/messages/en";
 
 /**
  * Dynamic Sitemap Generation
@@ -43,6 +44,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.6,
     },
+    {
+      path: "/powerbankstation-festival",
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    },
+    {
+      path: "/kennisbank",
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    },
+    ...enMessages.guides.articles.map((article) => ({
+      path: `/kennisbank/${article.slug}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    })),
     {
       path: "/contact",
       changeFrequency: "monthly" as const,

@@ -7,7 +7,7 @@ import { siteConfig } from "@/lib/seo";
  *
  * /_next/ must stay crawlable: search engines need its JS and CSS to
  * render the pages. AI search and answer crawlers are named explicitly so
- * PowerDon can be found and cited in AI answers (ChatGPT, Perplexity,
+ * Powerdon can be found and cited in AI answers (ChatGPT, Perplexity,
  * Claude, Gemini, Copilot).
  */
 const disallow = ["/api/", "/admin/", "/private/"];
