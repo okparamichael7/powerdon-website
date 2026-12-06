@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { FAQStructuredData } from "@/components/seo/faq-structured-data";
 import { useTranslation } from "@/lib/i18n/useTranslation";
 import { trackButtonClick } from "@/lib/analytics";
 
@@ -17,6 +18,9 @@ export function FestivalSection({ showHeading = true }: { showHeading?: boolean 
 
   return (
     <section id="festivals" className="scroll-mt-32">
+      {/* FAQPage schema for the FAQ shown in this section */}
+      <FAQStructuredData faqs={[...copy.faqs]} />
+
       {showHeading && (
         <div className="text-left mb-8">
           <h2 className="text-4xl lg:text-6xl font-light text-black mb-6">
