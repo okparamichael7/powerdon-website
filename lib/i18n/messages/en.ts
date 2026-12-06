@@ -696,109 +696,96 @@ export const enMessages = {
   seo: {
     site: {
       description:
-        "Fast charging and instant visibility in one compact form. Premium portable charging stations with built-in LED screens for events, festivals, and high-traffic locations. Reserve stations or advertise with PowerDon.",
+        "PowerDon places self-service power bank rental stations with built-in LED advertising screens at festivals and events in the Netherlands and Belgium. Free for organizers, with revenue share.",
       keywords: [
-        "portable charging stations",
-        "power bank rental",
-        "event charging solutions",
-        "festival charging",
-        "LED screen advertising",
-        "mobile charging",
-        "charging stations Netherlands",
-        "event power solutions",
-        "portable power banks",
-        "fast charging",
-        "digital signage",
-        "event technology",
+        "power bank rental station",
+        "power bank rental for events",
+        "festival phone charging",
+        "phone charging station for events",
+        "LED screen advertising at events",
+        "festival advertising",
+        "event technology Netherlands",
       ],
     },
     pages: {
       home: {
-        title: "PowerDon",
+        title: "Power Bank Rental Stations for Festivals & Events",
         description:
-          "Fast charging and instant visibility in one compact form. Premium portable charging stations with built-in LED screens for events, festivals, and high-traffic locations.",
+          "Self-service power bank rental stations with LED ad screens for festivals and events in the Netherlands and Belgium. Free for organizers, with revenue share.",
         keywords: [
-          "portable charging stations",
-          "event charging",
-          "charging stations Netherlands",
+          "power bank rental station",
+          "festival phone charging",
+          "power bank station for events",
+          "event charging station rental",
+          "LED screen advertising at events",
         ],
       },
       about: {
-        title: "About Us - Our Mission at PowerDon",
+        title: "About Us – Power Bank Rental from Rotterdam",
         description:
-          "Learn about PowerDon's mission to eliminate battery anxiety with reliable, accessible, and fast charging solutions. Discover our values: innovation, sustainability, community, and excellence.",
+          "PowerDon is a Rotterdam company keeping festival and event visitors charged with power bank rental stations, while brands reach them on built-in LED screens.",
         keywords: [
           "about PowerDon",
-          "charging station company",
-          "mission statement",
-          "sustainable charging",
-          "event technology company",
-          "Netherlands charging solutions",
+          "power bank rental company",
+          "Rotterdam event technology",
+          "festival charging company",
         ],
       },
       advertising: {
-        title: "Advertising on PowerDon - Maximize Your Brand Reach",
+        title: "Festival & Event Advertising on LED Screens",
         description:
-          "Advertise on PowerDon charging stations with high-visibility digital displays. Reach engaged audiences at events, festivals, and high-traffic locations. Flexible ad campaigns with real-time updates.",
+          "Advertise on PowerDon's LED screens at festivals and events. Reach visitors while they wait and charge their phone, with campaigns you can update in real time.",
         keywords: [
-          "advertising on charging stations",
-          "digital signage advertising",
-          "event advertising",
-          "LED screen advertising",
-          "brand visibility",
-          "event marketing",
           "festival advertising",
-          "targeted advertising",
+          "event advertising LED screen",
+          "digital signage at events",
+          "brand activation festival",
+          "advertising on charging stations",
         ],
       },
       advertisingQuote: {
-        title: "Request Advertising Quote - PowerDon",
+        title: "Request an Event Screen Advertising Quote",
         description:
-          "Get a custom advertising quote for your campaign on PowerDon charging stations. Request pricing for digital display ads, branded stations, and event partnerships.",
+          "Request a quote for advertising on PowerDon's LED screens at festivals and events: screen ads, branded stations and event partnerships.",
         keywords: [
-          "advertising quote",
-          "charging station advertising pricing",
-          "event advertising rates",
-          "digital signage pricing",
+          "festival advertising quote",
+          "event screen advertising pricing",
+          "branded charging station",
         ],
       },
       contact: {
-        title: "Contact Us - Get in Touch with PowerDon",
+        title: "Contact – Book a Power Bank Station",
         description:
-          "Contact PowerDon for questions about charging stations, advertising opportunities, or partnership inquiries. Reach us via email, phone, or our contact form.",
+          "Questions about power bank stations at your event or advertising on our screens? Contact PowerDon in Rotterdam by email, phone or the contact form.",
         keywords: [
           "contact PowerDon",
-          "charging station support",
-          "customer service",
-          "business inquiries",
-          "partnership contact",
+          "book power bank station",
+          "event charging enquiry",
         ],
       },
       reserve: {
-        title: "Reserve Charging Stations - Partner with PowerDon",
+        title: "Power Bank Station for Your Festival or Event",
         description:
-          "Reserve PowerDon charging stations for your event or festival. Zero investment required. Generate revenue, keep attendees connected, and enhance your event experience.",
+          "Get PowerDon power bank rental stations at your festival or event at no cost. We deliver, install and run them, and you earn a share of the rental revenue.",
         keywords: [
-          "reserve charging stations",
-          "event charging stations",
-          "festival charging",
-          "rent charging stations",
-          "event power solutions",
-          "partner with PowerDon",
+          "power bank station festival",
+          "power bank rental for events",
+          "phone charging at festivals",
+          "free charging station for events",
+          "revenue share charging station",
         ],
       },
       reserveForm: {
-        title: "Reserve Station Form - PowerDon",
+        title: "Request a Power Bank Station",
         description:
-          "Fill out the form to reserve PowerDon charging stations for your event. Get a custom proposal within 24 hours.",
+          "Request power bank rental stations for your festival or event. Fill in the form and receive a proposal within 24 hours.",
         keywords: [
-          "reserve station form",
-          "event booking",
-          "charging station reservation",
+          "request power bank station",
+          "book festival charging",
         ],
       },
       privacy: {
-        title: "Privacy Policy - PowerDon",
+        title: "Privacy Policy",
         description:
           "PowerDon Privacy Policy. Learn how we collect, use, and protect your personal information in compliance with GDPR and Dutch data protection laws.",
         keywords: [
@@ -809,7 +796,7 @@ export const enMessages = {
         ],
       },
       terms: {
-        title: "Terms of Use - PowerDon",
+        title: "Terms of Use",
         description:
           "PowerDon Terms of Use. Read our terms and conditions for using PowerDon charging stations, power bank rental services, and related services.",
         keywords: [
@@ -822,7 +809,23 @@ export const enMessages = {
     },
     schema: {
       serviceDescription:
-        "Premium portable charging stations with built-in LED screens for events, festivals, and high-traffic locations. Fast charging solutions with advertising opportunities.",
+        "Self-service power bank rental stations with built-in LED advertising screens for festivals and events, delivered, installed and managed by PowerDon.",
+      organizationDescription:
+        "PowerDon is a Rotterdam-based company that places self-service power bank rental stations with built-in LED advertising screens at festivals and events in the Netherlands and Belgium. Installation is free for organizers, who share in the rental revenue, and brands can advertise on the screens.",
+      services: {
+        stations: {
+          name: "Power bank rental stations for festivals and events",
+          serviceType: "Power bank rental station",
+          description:
+            "Self-service power bank rental stations delivered, installed and managed by PowerDon at festivals and events. Free for organizers, with a share of the rental revenue.",
+        },
+        advertising: {
+          name: "Advertising on LED screens at festivals and events",
+          serviceType: "Event advertising on digital screens",
+          description:
+            "Brands advertise on the built-in LED screens of PowerDon charging stations and reach visitors while they charge their phones.",
+        },
+      },
     },
   },
 } as const;

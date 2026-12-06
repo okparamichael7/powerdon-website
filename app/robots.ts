@@ -3,60 +3,35 @@ import { siteConfig } from "@/lib/seo";
 
 /**
  * Robots.txt Configuration
- * Controls search engine crawling behavior
- * 
- * Next.js automatically serves this at /robots.txt
+ * Next.js serves this at /robots.txt
+ *
+ * /_next/ must stay crawlable: search engines need its JS and CSS to
+ * render the pages. AI search and answer crawlers are named explicitly so
+ * PowerDon can be found and cited in AI answers (ChatGPT, Perplexity,
+ * Claude, Gemini, Copilot).
  */
-export default function robots(): MetadataRoute.Robots {
-  const baseUrl = siteConfig.url;
+const disallow = ["/api/", "/admin/", "/private/"];
 
+const aiCrawlers = [
+  "GPTBot",
+  "OAI-SearchBot",
+  "ChatGPT-User",
+  "PerplexityBot",
+  "Perplexity-User",
+  "ClaudeBot",
+  "Claude-SearchBot",
+  "Claude-User",
+  "Google-Extended",
+  "Applebot-Extended",
+];
+
+export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
-      {
-        userAgent: "*",
-        allow: "/",
-        disallow: [
-          "/api/",
-          "/admin/",
-          "/_next/",
-          "/private/",
-          "*.json",
-          // Add any other paths you want to block
-        ],
-      },
-      // Specific rules for different bots
-      {
-        userAgent: "Googlebot",
-        allow: "/",
-        disallow: ["/api/", "/admin/", "/_next/"],
-      },
-      {
-        userAgent: "Bingbot",
-        allow: "/",
-        disallow: ["/api/", "/admin/", "/_next/"],
-      },
-      {
-        userAgent: "Slurp", // Yahoo
-        allow: "/",
-        disallow: ["/api/", "/admin/", "/_next/"],
-      },
-      {
-        userAgent: "DuckDuckBot",
-        allow: "/",
-        disallow: ["/api/", "/admin/", "/_next/"],
-      },
-      {
-        userAgent: "Baiduspider",
-        allow: "/",
-        disallow: ["/api/", "/admin/", "/_next/"],
-      },
-      {
-        userAgent: "Yandex",
-        allow: "/",
-        disallow: ["/api/", "/admin/", "/_next/"],
-      },
+      { userAgent: "*", allow: "/", disallow },
+      { userAgent: aiCrawlers, allow: "/", disallow },
     ],
-    sitemap: `${baseUrl}/sitemap.xml`,
-    host: baseUrl,
+    sitemap: `${siteConfig.url}/sitemap.xml`,
+    host: siteConfig.url,
   };
 }
